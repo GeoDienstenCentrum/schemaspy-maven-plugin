@@ -7,11 +7,11 @@
         <engineVersion>13.0.0</engineVersion>
         <dataSource>
             <name>NVD API Last Checked</name>
-            <timestamp>2026-12-11T08:55:35Z</timestamp>
+            <timestamp>2026-12-11T11:48:35Z</timestamp>
         </dataSource>
         <dataSource>
             <name>NVD API Last Modified</name>
-            <timestamp>2026-12-11T08:17:46Z</timestamp>
+            <timestamp>2026-12-11T10:18:35Z</timestamp>
         </dataSource>
     </scanInfo>
     <projectInfo>
@@ -19,7 +19,7 @@
         <groupID>nl.geodienstencentrum.maven</groupID>
         <artifactID>schemaspy-maven-plugin</artifactID>
         <version>5.4.2-SNAPSHOT</version>
-        <reportDate>2026-12-11T08:55:58.932585258Z</reportDate>
+        <reportDate>2026-12-11T11:48:56.177464684Z</reportDate>
         <credits>This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov, Github Advisory Database (via NPM Audit API): https://github.com/advisories/, and the RetireJS community.</credits>
     </projectInfo>
     <dependencies>
@@ -285,7 +285,7 @@
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -1051,7 +1051,7 @@
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -9750,7 +9750,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -9925,7 +9925,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -13486,7 +13486,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -13671,7 +13671,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -13812,7 +13812,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -14669,7 +14669,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -14856,7 +14856,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -15509,7 +15509,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -22608,16 +22608,16 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-artifact-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-artifact/3.10.2/maven-artifact-3.10.2.jar</filePath>
-            <md5>f1068b6dcde73815800622cf26d87acc</md5>
-            <sha1>e29b1713bb33de971dce9b1434c8cd11806e4213</sha1>
-            <sha256>17ec804b0ab8a9763dbf82df78ff069217eb1ea55654fd70998b591cc2fb2c4b</sha256>
+            <fileName>maven-artifact-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-artifact/3.10.3/maven-artifact-3.10.3.jar</filePath>
+            <md5>c9d5f948311c585570a76f41bd122b39</md5>
+            <sha1>20b8d4d1819e3e98f99561ecdbc16b452b64a666</sha1>
+            <sha256>e5044315a2f99866089144f7862d257480f01f167f6c428d6b75f4f369bc01f7</sha256>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -22748,37 +22748,37 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-artifact@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-artifact@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-builder-support-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-builder-support/3.10.2/maven-builder-support-3.10.2.jar</filePath>
-            <md5>3eb6cca12d653539538c0dc265acfdc8</md5>
-            <sha1>167ff5c16c1f309992bd14fcaa85ab9a8a86b0dc</sha1>
-            <sha256>4207cd8e8c7495f4a68fc534ac3ac591b817a9f44860e5012c9dde2fdcce1475</sha256>
+            <fileName>maven-builder-support-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-builder-support/3.10.3/maven-builder-support-3.10.3.jar</filePath>
+            <md5>9f61f99e91a870879ae825d458148607</md5>
+            <sha1>a801b4dd7f93daab50a2952993454b09c0fbbba4</sha1>
+            <sha256>32444a6d18ba51082aca43e59a98198b02b4d65d78d49d967a5bf6a968478dff</sha256>
             <description>Support for descriptor builders (model, setting, toolchains)</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -22899,31 +22899,31 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-builder-support@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-builder-support@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-core-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-core/3.10.2/maven-core-3.10.2.jar</filePath>
-            <md5>f09e21730295fdc14dad33fff32a2cdd</md5>
-            <sha1>1ff78820e8d03c165b5e146c2b3b25ad010079c0</sha1>
-            <sha256>82f4a36e1b3736e8c19e5c7ae9db28cdfe4f3c37ee624ac2b4c466f579880bb3</sha256>
+            <fileName>maven-core-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-core/3.10.3/maven-core-3.10.3.jar</filePath>
+            <md5>31eea47cd65013386ba4422e3e047abe</md5>
+            <sha1>d72799fc97a620d71a7652caa9d41046d0091717</sha1>
+            <sha256>d1ef57a40d37094cc111f4ef6f9ed01ab9dedff5d07c6c397914114078a00500</sha256>
             <description>Maven Core classes.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
@@ -23050,41 +23050,41 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-core@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-core@3.10.3</id>
                 </package>
                 <vulnerabilityIds confidence="HIGHEST">
-                    <id>cpe:2.3:a:apache:maven:3.10.2:*:*:*:*:*:*:*</id>
-                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Aapache%3Amaven%3A3.10.2%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                    <id>cpe:2.3:a:apache:maven:3.10.3:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Aapache%3Amaven%3A3.10.3%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
                 </vulnerabilityIds>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-model-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-model/3.10.2/maven-model-3.10.2.jar</filePath>
-            <md5>0e38e2f36506fecee1a8459f4d2705dc</md5>
-            <sha1>7dc460c5fbf7873d5c2f19a1cd764fab7386d8e7</sha1>
-            <sha256>dee38d582509e560b73673df760f01629b599650f32ec2575f5a3c7c91a242a4</sha256>
+            <fileName>maven-model-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-model/3.10.3/maven-model-3.10.3.jar</filePath>
+            <md5>8308d608c85a151694e326d332a60658</md5>
+            <sha1>c9f53bc0c6847a28c8ec05761f57f5bb01dc74bc</sha1>
+            <sha256>aa4c9c86469b754962e32b025f15fa5debe544123e162afdec77639401c99b38</sha256>
             <description>Model for Maven POM (Project Object Model)</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -23215,37 +23215,37 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-model@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-model@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-model-builder-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-model-builder/3.10.2/maven-model-builder-3.10.2.jar</filePath>
-            <md5>f46b45966df32132dafd38aa91e7ff4a</md5>
-            <sha1>8086f9119282511d500c22d44b1ffd91055dc6b3</sha1>
-            <sha256>0f240468b42efc793d21c764447783282b7931f54f6beb46eedb680a8cbce857</sha256>
+            <fileName>maven-model-builder-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-model-builder/3.10.3/maven-model-builder-3.10.3.jar</filePath>
+            <md5>1a545a9c97d514c4c0635b30fa7614a6</md5>
+            <sha1>58a693f30219e79c9f9838a81f2acca1320ca704</sha1>
+            <sha256>bedde5fe97be6613065ab62714bc1cd2175af48e416f6167d131b7afecfa8d69</sha256>
             <description>The effective model builder, with inheritance, profile activation, interpolation, ...</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -23406,22 +23406,22 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-model-builder@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-model-builder@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
@@ -23577,11 +23577,11 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-plugin-api-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-plugin-api/3.10.2/maven-plugin-api-3.10.2.jar</filePath>
-            <md5>c2886c1773ec0c167baa76a60ad9ef08</md5>
-            <sha1>ea82563c0d4818b715b02f6a32181a6638fe5f06</sha1>
-            <sha256>478c7b60555a3c1b30613f275ba3e418c27351e276015584c62be7227060e5d2</sha256>
+            <fileName>maven-plugin-api-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-plugin-api/3.10.3/maven-plugin-api-3.10.3.jar</filePath>
+            <md5>9b4387aa0225297c2572130b15cbc22d</md5>
+            <sha1>7caa364e3af91ad004fccbe8b06afa3b85f5059f</sha1>
+            <sha256>e39f2d5ba75151f7c165c15ae2c2542893d9d28c9ea40577468adaac730fb98d</sha256>
             <description>The API for plugins - Mojos - development.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
@@ -23718,22 +23718,22 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-plugin-api@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-plugin-api@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
@@ -24070,17 +24070,17 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-repository-metadata-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-repository-metadata/3.10.2/maven-repository-metadata-3.10.2.jar</filePath>
-            <md5>6953ec2c8c7998e0d24540a9df510ca2</md5>
-            <sha1>17e3cba3c689beace6dcd3a36d33c7b48cc687be</sha1>
-            <sha256>37c7ccc9cfe10992c3992d394a23524100538bf66b1ef661274d087ebe4b90c4</sha256>
+            <fileName>maven-repository-metadata-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-repository-metadata/3.10.3/maven-repository-metadata-3.10.3.jar</filePath>
+            <md5>52afc404cd54092804d2655e62644e32</md5>
+            <sha1>e7d0e00f5600f67d87940ec88b69ad5498ac88af</sha1>
+            <sha256>7aada7ece98a409ae5b8b52bd50f5b8418014b356cd64ada8baeb110aefbb6bd</sha256>
             <description>Per-directory local and remote repository metadata.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -24211,38 +24211,38 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-repository-metadata@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-repository-metadata@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-api-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-api/2.0.26/maven-resolver-api-2.0.26.jar</filePath>
-            <md5>a0a7621c2bed76a2208c07c295b8784c</md5>
-            <sha1>1b2255fb26ad5ae28fffecc6b6f14edacda10459</sha1>
-            <sha256>6c9d688dfb3472e9989cb8d92e8f0ecd1c1af7150abff90d88f82781993e2d3f</sha256>
+            <fileName>maven-resolver-api-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-api/2.0.27/maven-resolver-api-2.0.27.jar</filePath>
+            <md5>057bc2484094203b691912c4ee9e9549</md5>
+            <sha1>fce939f84a448d93e63e5c109c2a609a48aadb03</sha1>
+            <sha256>336cebe6c14baa755b656701681eaa34b501145212f504a5b71b5a4b480a67b9</sha256>
             <description>The application programming interface for the repository system.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -24388,43 +24388,43 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-api@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-api@2.0.27</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-connector-basic-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-connector-basic/2.0.26/maven-resolver-connector-basic-2.0.26.jar</filePath>
-            <md5>2558a1cc3ee98fc47800864c00c0f165</md5>
-            <sha1>6c24c3b15acbedcbb2a5b48b743151b05cba63a3</sha1>
-            <sha256>cf9b3226cf109ee3c6de3e956fd5e6cee310c1b8ece364a057dd74cbc5355000</sha256>
+            <fileName>maven-resolver-connector-basic-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-connector-basic/2.0.27/maven-resolver-connector-basic-2.0.27.jar</filePath>
+            <md5>2f1550d8bb3c34180a8b0c714d7517a2</md5>
+            <sha1>45d14110998c78cab98ac321154afa04a56cd1b3</sha1>
+            <sha256>c768094a7f54237646de7220334d6e6f9cb3d4d711b76ef3fc9b5b482134538e</sha256>
             <description>A repository connector implementation for repositories using URI-based layouts.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -24580,43 +24580,43 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-connector-basic@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-connector-basic@2.0.27</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-impl-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-impl/2.0.26/maven-resolver-impl-2.0.26.jar</filePath>
-            <md5>1997da6642e361d6215b2defe15daf21</md5>
-            <sha1>3af866df89665c9272402ed86705f883647715bf</sha1>
-            <sha256>9b819c54f917229ea5302733b2fc1e87ac3aa04f3b2218b5b7b286a827532c2b</sha256>
+            <fileName>maven-resolver-impl-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-impl/2.0.27/maven-resolver-impl-2.0.27.jar</filePath>
+            <md5>8af5fbb79defeebbc8c08734622d0e7a</md5>
+            <sha1>b3cda66ec8fc454324ab6ad7ac4240b2cc0f2265</sha1>
+            <sha256>11e879d1f305c0dcbe3231f49dda878991b5abbbc55d65d5fcf6bb1e82a15379</sha256>
             <description>An implementation of the repository system.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -24762,43 +24762,43 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-impl@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-impl@2.0.27</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-named-locks-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-named-locks/2.0.26/maven-resolver-named-locks-2.0.26.jar</filePath>
-            <md5>f69617663b46b474bace03fbc15c61c7</md5>
-            <sha1>a58f506a0ac096f8827f8af64be44dc93b367cf0</sha1>
-            <sha256>77f9e1c25fddb4499fb444f2e357f14266917992409aff2515239d58928c24a0</sha256>
+            <fileName>maven-resolver-named-locks-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-named-locks/2.0.27/maven-resolver-named-locks-2.0.27.jar</filePath>
+            <md5>de2c905d1a107b6c2143d534291cf31e</md5>
+            <sha1>1bdec8075a460792fa3c69413d56ca090c2cbab1</sha1>
+            <sha256>81f2b4a0f3a17094020cb8ff4a57e59761539b77b8215c459cde543e3dabc62e</sha256>
             <description>A synchronization utility implementation using Named locks.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -24949,42 +24949,42 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-named-locks@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-named-locks@2.0.27</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-provider-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-resolver-provider/3.10.2/maven-resolver-provider-3.10.2.jar</filePath>
-            <md5>6a642a1a084f02551d5eebdf70086a2c</md5>
-            <sha1>76fa6a3f6c7ff50161b8672bf45fe70c79b57a62</sha1>
-            <sha256>17976922f17ab4de1cf884ffe463a55f7c4684ea444dc766cf86e441bcb71b5d</sha256>
+            <fileName>maven-resolver-provider-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-resolver-provider/3.10.3/maven-resolver-provider-3.10.3.jar</filePath>
+            <md5>54ba1cdd3fc99011b2cef7ea0a10c30b</md5>
+            <sha1>beb3f28b3b6aaec6e176a7cfe4bf44d8510e7310</sha1>
+            <sha256>eda37dd932ee9dca3c8c6ff2f233b844b0191609111821310ed6a5d89a04ad96</sha256>
             <description>Extensions to Maven Resolver for utilizing Maven POM and repository metadata.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -25115,38 +25115,38 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-resolver-provider@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-resolver-provider@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-spi-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-spi/2.0.26/maven-resolver-spi-2.0.26.jar</filePath>
-            <md5>2e1d1ba39466240071a874568719cb1c</md5>
-            <sha1>cb77e81d812ea9392875128a82804a4d3ca8d6bf</sha1>
-            <sha256>ec2f2e50e4bc42d92eb6844e21675bd52ad14ab49da59d89c8ca2be0a72a5ae1</sha256>
+            <fileName>maven-resolver-spi-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-spi/2.0.27/maven-resolver-spi-2.0.27.jar</filePath>
+            <md5>0d8a35cb47c3240f7392aafa8ac66056</md5>
+            <sha1>f205a827dbee96eb5c1c9c2e2ec9b4b34736360b</sha1>
+            <sha256>3c99c26d631d3b1595e243543cb313968c2edffe7633ca4bf7d322de1203e22c</sha256>
             <description>The service provider interface for repository system implementations and repository connectors.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -25292,43 +25292,43 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-spi@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-spi@2.0.27</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-transport-apache-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-transport-apache/2.0.26/maven-resolver-transport-apache-2.0.26.jar</filePath>
-            <md5>51117bf8824414c6aa6ba628bf182143</md5>
-            <sha1>f9acc32de8ec514deb00f655d83b2c02460c7fd9</sha1>
-            <sha256>8c5e7def9fa454d38e174d4376469dd2c1e8f3766e1e67c0158b2e3165a957d5</sha256>
+            <fileName>maven-resolver-transport-apache-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-transport-apache/2.0.27/maven-resolver-transport-apache-2.0.27.jar</filePath>
+            <md5>0117eafc8c447288c914d7623250e2f1</md5>
+            <sha1>33e0e4b9bf3c2f1bc3302c3e770e9dee2389c76d</sha1>
+            <sha256>c65931a15c2495fd3b575615c177bec851d2c492febd1b128a0c73ec39501e29</sha256>
             <description>A transport implementation for repositories using http:// and https:// URLs based on Apache HTTP Client 4.5.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -25484,46 +25484,46 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-transport-apache@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-transport-apache@2.0.27</id>
                 </package>
                 <vulnerabilityIds confidence="LOW">
-                    <id>cpe:2.3:a:apache-ssl:apache-ssl:2.0.26:*:*:*:*:*:*:*</id>
+                    <id>cpe:2.3:a:apache-ssl:apache-ssl:2.0.27:*:*:*:*:*:*:*</id>
                 </vulnerabilityIds>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-transport-file-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-transport-file/2.0.26/maven-resolver-transport-file-2.0.26.jar</filePath>
-            <md5>58967218f59d57c9664cc831944e3cd9</md5>
-            <sha1>523ffc10440b407d7e745475f1aff42f3978e106</sha1>
-            <sha256>536e8bc840199ca6a55cece18725cbdc25d64045f96761269177a0e7eb4063d0</sha256>
+            <fileName>maven-resolver-transport-file-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-transport-file/2.0.27/maven-resolver-transport-file-2.0.27.jar</filePath>
+            <md5>44f9d8b8b14d64471b0b79b0b6126583</md5>
+            <sha1>e1645d891249901e07a2f3ee6e48766b9b8c162b</sha1>
+            <sha256>91b4eb3e8cda0b451ee2a3d840715e7d5377307bfa063edabe1418c9917e512c</sha256>
             <description>A transport implementation for repositories using file:// URLs.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -25679,43 +25679,43 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-transport-file@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-transport-file@2.0.27</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-resolver-util-2.0.26.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-util/2.0.26/maven-resolver-util-2.0.26.jar</filePath>
-            <md5>6885fa43f17030bfbd9c9bae79eb05c9</md5>
-            <sha1>cab6cee4c8aee513502288ccbcbf1c3a2c216518</sha1>
-            <sha256>f5693cba5106ed4f3a303e4f83775bb95e77ce3d320995854b9066e53204f50d</sha256>
+            <fileName>maven-resolver-util-2.0.27.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/resolver/maven-resolver-util/2.0.27/maven-resolver-util-2.0.27.jar</filePath>
+            <md5>49ddbf9e032bce95fc84db7ad5ed8063</md5>
+            <sha1>c7c28fa397a071676830f4c94e29ce3f1f50ec7a</sha1>
+            <sha256>132108fc95454967c93ed68630a23ece30d0f30539c3f37edef405662f2fe9dd</sha256>
             <description>A collection of utility classes to ease usage of the repository system.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -25871,42 +25871,42 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.26</value>
+                    <value>2.0.27</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-util@2.0.26</id>
+                    <id>pkg:maven/org.apache.maven.resolver/maven-resolver-util@2.0.27</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-settings-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-settings/3.10.2/maven-settings-3.10.2.jar</filePath>
-            <md5>d0444edf4a60c086dd3a922240f76c00</md5>
-            <sha1>4455f71082bddbb833c636fba4ea3e00b5b2cb54</sha1>
-            <sha256>19c34ab46f047475721f85b9a482e45f0f700238cc1276ed6894301ea8434a21</sha256>
+            <fileName>maven-settings-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-settings/3.10.3/maven-settings-3.10.3.jar</filePath>
+            <md5>57be75752e692991479ef512aea413a2</md5>
+            <sha1>1dc7af4bb4975f613f983f103305ef7d5ce806b0</sha1>
+            <sha256>7b4e96b71cc4cd34e0e32ac094699910bc749be1ea2f2483bbd55810b9f79c69</sha256>
             <description>Maven Settings model.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -26037,37 +26037,37 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-settings@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-settings@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-settings-builder-3.10.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-settings-builder/3.10.2/maven-settings-builder-3.10.2.jar</filePath>
-            <md5>4211e453ffdd40632f6bc4e1f3b12896</md5>
-            <sha1>bda6d69011cf9ead220ef615c45aaea526052352</sha1>
-            <sha256>684f4e0c1031466d79cc84c7ee8446f2c3d87e2e1493a7cb3d391467b55f7317</sha256>
+            <fileName>maven-settings-builder-3.10.3.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/maven-settings-builder/3.10.3/maven-settings-builder-3.10.3.jar</filePath>
+            <md5>0ce29158048554434439e73e60eb3479</md5>
+            <sha1>a6aba58f06a30ac08e28424b1fdadd077ef3212e</sha1>
+            <sha256>32962eec3aef215cd7af2795d17440ae6afcf6234537d8e76faaa4346a76d94d</sha256>
             <description>The effective settings builder, with inheritance and password decryption.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -26198,22 +26198,22 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.10.2</value>
+                    <value>3.10.3</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven/maven-settings-builder@3.10.2</id>
+                    <id>pkg:maven/org.apache.maven/maven-settings-builder@3.10.3</id>
                 </package>
             </identifiers>
         </dependency>
@@ -27511,7 +27511,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -27728,7 +27728,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -28087,7 +28087,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -28198,18 +28198,18 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>plexus-classworlds-2.12.1.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-classworlds/2.12.1/plexus-classworlds-2.12.1.jar</filePath>
-            <md5>68565026a6d56205927ba80bbdfad189</md5>
-            <sha1>a050c2d8c80e8cc20c423ccd189c262a5d85a260</sha1>
-            <sha256>7f88ef8b83d6f2be46b12f17b982439a5ec83c566f5e2a04dad2d684e73cda94</sha256>
+            <fileName>plexus-classworlds-2.12.2.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-classworlds/2.12.2/plexus-classworlds-2.12.2.jar</filePath>
+            <md5>bac4d343b055c9cac6b4748b51881293</md5>
+            <sha1>9b20ea85cad2d1079ce3a2d11c5cb055a041d6f1</sha1>
+            <sha256>7aa884e2cd9f300693b151b19ed3197ad2ac1c4bc3f730929b372fda6e36bfa6</sha256>
             <description>A class loader framework</description>
             <license>https://www.apache.org/licenses/LICENSE-2.0.txt</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -28240,7 +28240,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>25</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
@@ -28320,7 +28320,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>25</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
@@ -28375,32 +28375,32 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.12.1</value>
+                    <value>2.12.2</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Bundle-Version</name>
-                    <value>2.12.1</value>
+                    <value>2.12.2</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.12.1</value>
+                    <value>2.12.2</value>
                 </evidence>
                 <evidence type="version" confidence="LOW">
                     <source>pom</source>
                     <name>parent-version</name>
-                    <value>2.12.1</value>
+                    <value>2.12.2</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.12.1</value>
+                    <value>2.12.2</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.codehaus.plexus/plexus-classworlds@2.12.1</id>
+                    <id>pkg:maven/org.codehaus.plexus/plexus-classworlds@2.12.2</id>
                 </package>
             </identifiers>
         </dependency>
@@ -28416,7 +28416,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -29048,7 +29048,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -29163,11 +29163,11 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>plexus-utils-3.6.4.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-utils/3.6.4/plexus-utils-3.6.4.jar</filePath>
-            <md5>4ccdde118fb576e040cb1e22043cce08</md5>
-            <sha1>734295b3ee9faf268b47850f15c9568d7635474e</sha1>
-            <sha256>ce50e7e865a648d42497a53880a6860de5a85b354c58aac2502bc97b084671ec</sha256>
+            <fileName>plexus-utils-3.7.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-utils/3.7.0/plexus-utils-3.7.0.jar</filePath>
+            <md5>192fa7ab1063beef92b20d7cf6d487af</md5>
+            <sha1>b5320dce4d540eef1926be9082c676209a072c48</sha1>
+            <sha256>89f182529e4919ff6206481b42a6f36984ef8368c2c9fbb2f0b729d72cbe0c2b</sha256>
             <description>A collection of various utility classes to ease working with strings, files, command lines, XML and
     more.</description>
             <license>Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0.txt</license>
@@ -29175,7 +29175,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-plugin-api@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -29216,7 +29216,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>17</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -29301,7 +29301,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>17</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -29346,31 +29346,31 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.6.4</value>
+                    <value>3.7.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.6.4</value>
+                    <value>3.7.0</value>
                 </evidence>
                 <evidence type="version" confidence="LOW">
                     <source>pom</source>
                     <name>parent-version</name>
-                    <value>3.6.4</value>
+                    <value>3.7.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.6.4</value>
+                    <value>3.7.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.codehaus.plexus/plexus-utils@3.6.4</id>
+                    <id>pkg:maven/org.codehaus.plexus/plexus-utils@3.7.0</id>
                 </package>
                 <vulnerabilityIds confidence="HIGHEST">
-                    <id>cpe:2.3:a:codehaus-plexus:plexus-utils:3.6.4:*:*:*:*:*:*:*</id>
-                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Acodehaus-plexus%3Aplexus-utils%3A3.6.4%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                    <id>cpe:2.3:a:codehaus-plexus:plexus-utils:3.7.0:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Acodehaus-plexus%3Aplexus-utils%3A3.7.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
                 </vulnerabilityIds>
             </identifiers>
         </dependency>
@@ -39980,7 +39980,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven/maven-core@3.10.2</reference>
+                <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">

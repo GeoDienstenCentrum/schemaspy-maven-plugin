@@ -22,8 +22,8 @@
                         "url": "https://github.com/dependency-check/DependencyCheck/"
         },
 
-        "end_time": "2026-12-11T08:55:58",
-                "start_time": "2026-12-11T08:55:58",
+        "end_time": "2026-12-11T11:48:56",
+                "start_time": "2026-12-11T11:48:56",
                 "status":  "success"  ,
                 "type": "dependency_scanning"
 
@@ -10039,35 +10039,35 @@
                         "package": {
                             "name": "org.apache.maven:maven-artifact"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven:maven-builder-support"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven:maven-core"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven:maven-model"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven:maven-model-builder"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
@@ -10081,7 +10081,7 @@
                         "package": {
                             "name": "org.apache.maven:maven-plugin-api"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
@@ -10102,84 +10102,84 @@
                         "package": {
                             "name": "org.apache.maven:maven-repository-metadata"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-api"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-connector-basic"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-impl"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-named-locks"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven:maven-resolver-provider"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-spi"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-transport-apache"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-transport-file"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven.resolver:maven-resolver-util"
                         },
-                        "version": "2.0.26"
+                        "version": "2.0.27"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven:maven-settings"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
                         "package": {
                             "name": "org.apache.maven:maven-settings-builder"
                         },
-                        "version": "3.10.2"
+                        "version": "3.10.3"
 
                                                                                                                     }
 ,                    {
@@ -10256,7 +10256,7 @@
                         "package": {
                             "name": "org.codehaus.plexus:plexus-classworlds"
                         },
-                        "version": "2.12.1"
+                        "version": "2.12.2"
 
                                                                                                                     }
 ,                    {
@@ -10298,7 +10298,7 @@
                         "package": {
                             "name": "org.codehaus.plexus:plexus-utils"
                         },
-                        "version": "3.6.4"
+                        "version": "3.7.0"
 
                                                                                                                     }
 ,                    {
