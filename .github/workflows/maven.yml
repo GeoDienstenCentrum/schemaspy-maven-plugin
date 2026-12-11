@@ -24,7 +24,7 @@ jobs:
       matrix:        
         java: [ 17, 21 ]
         java_dist: ["temurin"]
-        maven: [ "3.8.9", "3.10.0" ]
+        maven: [ "3.8.9", "3.10.3" ]
         include:
           - java: 25
             java_dist: "temurin"
