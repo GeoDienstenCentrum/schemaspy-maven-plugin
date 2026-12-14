@@ -7,19 +7,19 @@
         <engineVersion>13.0.0</engineVersion>
         <dataSource>
             <name>NVD API Last Checked</name>
-            <timestamp>2026-12-11T11:48:35Z</timestamp>
+            <timestamp>2026-12-14T14:06:47Z</timestamp>
         </dataSource>
         <dataSource>
             <name>NVD API Last Modified</name>
-            <timestamp>2026-12-11T10:18:35Z</timestamp>
+            <timestamp>2026-12-14T13:59:04Z</timestamp>
         </dataSource>
     </scanInfo>
     <projectInfo>
         <name>SchemaSpy Maven Plugin</name>
         <groupID>nl.geodienstencentrum.maven</groupID>
         <artifactID>schemaspy-maven-plugin</artifactID>
-        <version>5.4.2-SNAPSHOT</version>
-        <reportDate>2026-12-11T11:48:56.177464684Z</reportDate>
+        <version>6.0.0-SNAPSHOT</version>
+        <reportDate>2026-12-14T14:07:17.799206075Z</reportDate>
         <credits>This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov, Github Advisory Database (via NPM Audit API): https://github.com/advisories/, and the RetireJS community.</credits>
     </projectInfo>
     <dependencies>
@@ -3119,7 +3119,7 @@
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -5633,557 +5633,6 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>commons-digester3-3.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/commons/commons-digester3/3.2/commons-digester3-3.2.jar</filePath>
-            <md5>41d2c62c7aedafa7a3627794abc83f71</md5>
-            <sha1>c3f68c5ff25ec5204470fd8fdf4cb8feff5e8a79</sha1>
-            <sha256>1c150e3d2df4b4237b47e28fea2079fb0da324578d5cca6a5fed2e37a62082ec</sha256>
-            <description>
-    The Apache Commons Digester package lets you configure an XML to Java
-    object mapping module which triggers certain actions called rules whenever
-    a particular pattern of nested XML elements is recognized.
-  </description>
-            <license>http://www.apache.org/licenses/LICENSE-2.0.txt</license>
-            <projectReferences>
-                <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
-            </projectReferences>
-            <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
-            </includedBy>
-            <evidenceCollected>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>file</source>
-                    <name>name</name>
-                    <value>commons-digester3</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>apache</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>commons</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>digester</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>digester3</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>rules</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>bundle-docurl</name>
-                    <value>http://commons.apache.org/digester/</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>bundle-symbolicname</name>
-                    <value>org.apache.commons.digester</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>implementation-build</name>
-                    <value>tags/DIGESTER3_3_2_RC2@r1212807; 2011-12-10 15:57:06+0100</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Vendor</name>
-                    <value>The Apache Software Foundation</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>Implementation-Vendor-Id</name>
-                    <value>org.apache</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>specification-vendor</name>
-                    <value>The Apache Software Foundation</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>commons-digester3</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>commons-digester3</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>craigmcc@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>jfarcand@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>jstrachan@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>jvanzyl@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>mbenson AT apache DOT org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>rahul AT apache DOT org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>rdonkin@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>sanders@totalsync.com</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>simonetripodi AT apache DOT org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>skitching@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>tobrien@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>craigmcc</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>jfarcand</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>jstrachan</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>jvanzyl</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>mbenson</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>rahul</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>rdonkin</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>sanders</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>simonetripodi</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>skitching</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>tobrien</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Craig McClanahan</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>James Strachan</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Jason van Zyl</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Jean-Francois Arcand</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Matt Benson</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Rahul Akolkar</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Robert Burrell Donkin</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Scott Sanders</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Simon Kitching</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Simone Tripodi</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Tim OBrien</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>groupid</name>
-                    <value>org.apache.commons</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>pom</source>
-                    <name>name</name>
-                    <value>Apache Commons Digester</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>parent-artifactid</name>
-                    <value>commons-parent</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>url</name>
-                    <value>http://commons.apache.org/digester/</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>file</source>
-                    <name>name</name>
-                    <value>commons-digester3</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>apache</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>commons</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>digester</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>digester3</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>rules</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>bundle-docurl</name>
-                    <value>http://commons.apache.org/digester/</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>Bundle-Name</name>
-                    <value>Apache Commons Digester</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>bundle-symbolicname</name>
-                    <value>org.apache.commons.digester</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>implementation-build</name>
-                    <value>tags/DIGESTER3_3_2_RC2@r1212807; 2011-12-10 15:57:06+0100</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Title</name>
-                    <value>Apache Commons Digester</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>specification-title</name>
-                    <value>Apache Commons Digester</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>commons-digester3</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>craigmcc@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>jfarcand@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>jstrachan@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>jvanzyl@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>mbenson AT apache DOT org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>rahul AT apache DOT org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>rdonkin@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>sanders@totalsync.com</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>simonetripodi AT apache DOT org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>skitching@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>tobrien@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>craigmcc</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>jfarcand</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>jstrachan</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>jvanzyl</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>mbenson</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>rahul</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>rdonkin</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>sanders</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>simonetripodi</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>skitching</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>tobrien</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Craig McClanahan</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>James Strachan</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Jason van Zyl</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Jean-Francois Arcand</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Matt Benson</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Rahul Akolkar</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Robert Burrell Donkin</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Scott Sanders</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Simon Kitching</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Simone Tripodi</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Tim OBrien</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>groupid</name>
-                    <value>org.apache.commons</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>pom</source>
-                    <name>name</name>
-                    <value>Apache Commons Digester</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>parent-artifactid</name>
-                    <value>commons-parent</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>url</name>
-                    <value>http://commons.apache.org/digester/</value>
-                </evidence>
-                <evidence type="version" confidence="HIGH">
-                    <source>file</source>
-                    <name>version</name>
-                    <value>3.2</value>
-                </evidence>
-                <evidence type="version" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Version</name>
-                    <value>3.2</value>
-                </evidence>
-                <evidence type="version" confidence="LOW">
-                    <source>pom</source>
-                    <name>parent-version</name>
-                    <value>3.2</value>
-                </evidence>
-                <evidence type="version" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>version</name>
-                    <value>3.2</value>
-                </evidence>
-            </evidenceCollected>
-            <identifiers>
-                <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.commons/commons-digester3@3.2</id>
-                </package>
-            </identifiers>
-        </dependency>
-        <dependency isVirtual="false">
             <fileName>commons-lang3-3.22.0.jar</fileName>
             <filePath>/home/runner/.m2/repository/org/apache/commons/commons-lang3/3.22.0/commons-lang3-3.22.0.jar</filePath>
             <md5>7e31774c9e2adfe616856c0be006b288</md5>
@@ -6207,7 +5656,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -7625,399 +7074,6 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>commons-text-1.12.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/commons/commons-text/1.12.0/commons-text-1.12.0.jar</filePath>
-            <md5>544add6fbc8d4b100b07c3692d08099e</md5>
-            <sha1>66aa90dc099701c4d3b14bd256c328f592ccf0d6</sha1>
-            <sha256>de023257ff166044a56bd1aa9124e843cd05dac5806cc705a9311f3556d5a15f</sha256>
-            <description>Apache Commons Text is a set of utility functions and reusable components for the purpose of processing
-    and manipulating text that should be of use in a Java environment.
-  </description>
-            <license>https://www.apache.org/licenses/LICENSE-2.0.txt</license>
-            <projectReferences>
-                <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
-            </projectReferences>
-            <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
-            </includedBy>
-            <evidenceCollected>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>file</source>
-                    <name>name</name>
-                    <value>commons-text</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>apache</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>commons</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>text</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>automatic-module-name</name>
-                    <value>org.apache.commons.text</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>build-jdk-spec</name>
-                    <value>17</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>bundle-docurl</name>
-                    <value>https://commons.apache.org/proper/commons-text</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>bundle-symbolicname</name>
-                    <value>org.apache.commons.text</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Vendor</name>
-                    <value>The Apache Software Foundation</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>multi-release</name>
-                    <value>true</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>specification-vendor</name>
-                    <value>The Apache Software Foundation</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>commons-text</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>commons-text</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>britter@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>chtompki@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>djones@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>ggregory at apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>kinow@apache.org</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>britter</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>chtompki</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>djones</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>ggregory</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>kinow</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Benedikt Ritter</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Bruno P. Kinoshita</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Duncan Jones</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Gary Gregory</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Rob Tompkins</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer org</name>
-                    <value>The Apache Software Foundation</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer org URL</name>
-                    <value>https://www.apache.org/</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>groupid</name>
-                    <value>org.apache.commons</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>pom</source>
-                    <name>name</name>
-                    <value>Apache Commons Text</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>parent-artifactid</name>
-                    <value>commons-parent</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>url</name>
-                    <value>https://commons.apache.org/proper/commons-text</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>file</source>
-                    <name>name</name>
-                    <value>commons-text</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>apache</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>commons</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>text</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>automatic-module-name</name>
-                    <value>org.apache.commons.text</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>build-jdk-spec</name>
-                    <value>17</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>bundle-docurl</name>
-                    <value>https://commons.apache.org/proper/commons-text</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>Bundle-Name</name>
-                    <value>Apache Commons Text</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>bundle-symbolicname</name>
-                    <value>org.apache.commons.text</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Title</name>
-                    <value>Apache Commons Text</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>multi-release</name>
-                    <value>true</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>specification-title</name>
-                    <value>Apache Commons Text</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>commons-text</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>britter@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>chtompki@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>djones@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>ggregory at apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>kinow@apache.org</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>britter</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>chtompki</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>djones</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>ggregory</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer id</name>
-                    <value>kinow</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Benedikt Ritter</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Bruno P. Kinoshita</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Duncan Jones</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Gary Gregory</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Rob Tompkins</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer org</name>
-                    <value>The Apache Software Foundation</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer org URL</name>
-                    <value>https://www.apache.org/</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>groupid</name>
-                    <value>org.apache.commons</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>pom</source>
-                    <name>name</name>
-                    <value>Apache Commons Text</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>parent-artifactid</name>
-                    <value>commons-parent</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>url</name>
-                    <value>https://commons.apache.org/proper/commons-text</value>
-                </evidence>
-                <evidence type="version" confidence="HIGH">
-                    <source>file</source>
-                    <name>version</name>
-                    <value>1.12.0</value>
-                </evidence>
-                <evidence type="version" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Bundle-Version</name>
-                    <value>1.12.0</value>
-                </evidence>
-                <evidence type="version" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Version</name>
-                    <value>1.12.0</value>
-                </evidence>
-                <evidence type="version" confidence="LOW">
-                    <source>pom</source>
-                    <name>parent-version</name>
-                    <value>1.12.0</value>
-                </evidence>
-                <evidence type="version" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>version</name>
-                    <value>1.12.0</value>
-                </evidence>
-            </evidenceCollected>
-            <identifiers>
-                <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.commons/commons-text@1.12.0</id>
-                </package>
-                <vulnerabilityIds confidence="HIGHEST">
-                    <id>cpe:2.3:a:apache:commons_text:1.12.0:*:*:*:*:*:*:*</id>
-                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Aapache%3Acommons_text%3A1.12.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
-                </vulnerabilityIds>
-            </identifiers>
-        </dependency>
-        <dependency isVirtual="false">
             <fileName>compiler-0.9.10.jar</fileName>
             <filePath>/home/runner/.m2/repository/com/github/spullara/mustache/java/compiler/0.9.10/compiler-0.9.10.jar</filePath>
             <md5>5638fc78a17d5063cc4b0d00f6e87491</md5>
@@ -8317,17 +7373,17 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-core-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-core/2.0.0/doxia-core-2.0.0.jar</filePath>
-            <md5>c0fb5fa304380a070a896e79a62b6932</md5>
-            <sha1>6b8dd422ff321fdbf32a0196b85cce3d63cfe68c</sha1>
-            <sha256>939183cf5ced6741745b2475a4adf78ca85885ee0dad6dae28dd3f25bd447ff3</sha256>
+            <fileName>doxia-core-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-core/2.2.0/doxia-core-2.2.0.jar</filePath>
+            <md5>2022d31c3d25000e2de23b322eb4ef02</md5>
+            <sha1>fa2f438f9fcdcf34c45110916bbf70af8d95b04b</sha1>
+            <sha256>fed7c659aee0374e87ac2e8b012522ab0f95dc016af2a9cc7e761f49028729f9</sha256>
             <description>Doxia core classes and interfaces.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -8353,7 +7409,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -8413,7 +7469,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -8448,37 +7504,37 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-core@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-core@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-integration-tools-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-integration-tools/2.0.0/doxia-integration-tools-2.0.0.jar</filePath>
-            <md5>b8e18118b11a20e0ddc66b235989682e</md5>
-            <sha1>ce08d289ed826416983860fb2adced6dd7ade550</sha1>
-            <sha256>4aee72f9b30b507964c2f52b63f70e7b41fb9d957359cb5dc13c428abb4b6189</sha256>
+            <fileName>doxia-integration-tools-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-integration-tools/2.2.0/doxia-integration-tools-2.2.0.jar</filePath>
+            <md5>bde957abb9dfbfd09fdd11797bf04521</md5>
+            <sha1>1bf2874c31a0d6cf4b481a0d5dacd5c700c39101</sha1>
+            <sha256>d6be915c0611908f48fcaf9d206eb433d6448370e5141fdbe8f27474330929fc</sha256>
             <description>A collection of tools to help the integration of Doxia Sitetools in Maven plugins.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -8509,7 +7565,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -8574,7 +7630,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -8609,38 +7665,38 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-integration-tools@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-integration-tools@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-module-apt-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-module-apt/2.0.0/doxia-module-apt-2.0.0.jar</filePath>
-            <md5>f6613830c1f558b909b32d3e3e271911</md5>
-            <sha1>0505b4e8d57eb3f8c3d66adcca85ce09311742ba</sha1>
-            <sha256>f4a846c448ca85358279184a310f6ee3f46fa39688f74a72961c1bfe222f28a6</sha256>
+            <fileName>doxia-module-apt-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-module-apt/2.2.0/doxia-module-apt-2.2.0.jar</filePath>
+            <md5>ec258dde26b2f5ccfd1b820e6d5969e9</md5>
+            <sha1>0ad17ede3abb1c0c22a538e54ec3a3a7861842db</sha1>
+            <sha256>c9f1588bfc0ea159660fbacb819cbc646dbbd0ef52ba7d5f51d2fe26a09121c7</sha256>
             <description>A Doxia module for Almost Plain Text source documents.
     APT format is supported both as source and target formats.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:runtime</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -8671,7 +7727,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -8736,7 +7792,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -8771,38 +7827,38 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-module-apt@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-module-apt@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-module-xdoc-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-module-xdoc/2.0.0/doxia-module-xdoc-2.0.0.jar</filePath>
-            <md5>dd12065dc641017da7006cb39f0490e5</md5>
-            <sha1>fe3a51c0226cb7cdfdcc97b73681f6ee80fad72c</sha1>
-            <sha256>7956aca14f8adbc48bac86b218701dd44cc990063a69edbfca363b105994a474</sha256>
+            <fileName>doxia-module-xdoc-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-module-xdoc/2.2.0/doxia-module-xdoc-2.2.0.jar</filePath>
+            <md5>9165b18d740971286d9e98a420e4ceab</md5>
+            <sha1>cc29b01785c0ade069e85fd53ab9282147a8c421</sha1>
+            <sha256>ae29ae068317b9404b1970fc29ba2cd0082e31d34424e66fdf434a29c02c62ee</sha256>
             <description>A Doxia module for Xdoc source documents.
     Xdoc format is supported both as source and target formats.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:runtime</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -8833,7 +7889,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -8898,7 +7954,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -8933,38 +7989,38 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-module-xdoc@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-module-xdoc@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-module-xhtml5-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-module-xhtml5/2.0.0/doxia-module-xhtml5-2.0.0.jar</filePath>
-            <md5>2369dd687d9b13d115157299d09ca7d4</md5>
-            <sha1>15fbcfe42e0a50eb33adbc061c9b4db84ec0470e</sha1>
-            <sha256>c91557679a0eb9fde3175055628ceb7b8fd5ab6d308340770d236fb06265dc26</sha256>
+            <fileName>doxia-module-xhtml5-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-module-xhtml5/2.2.0/doxia-module-xhtml5-2.2.0.jar</filePath>
+            <md5>29b8b5ee1e5d54d177b501b113b848cf</md5>
+            <sha1>aa9eed1a3f85a4b56f6ce4ad226c9bf4ac90ae39</sha1>
+            <sha256>2be337a6420ad016de8f75684df585556ffa74005166f0b7e67910bb42bca630</sha256>
             <description>A Doxia module for Xhtml5 source documents.
     Xhtml5 format is supported both as source and target formats.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -8995,7 +8051,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -9060,7 +8116,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -9095,37 +8151,37 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-module-xhtml5@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-module-xhtml5@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-sink-api-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-sink-api/2.0.0/doxia-sink-api-2.0.0.jar</filePath>
-            <md5>0ac989158733a584c6b82e6ab1edc8ec</md5>
-            <sha1>d767d78857c1fb3cbd21ae3a7870894476ecb0fc</sha1>
-            <sha256>fba33eaee3b01547bcd14b05ebc37f7dacef1819ad9ee7a5b27899afd3472cf4</sha256>
+            <fileName>doxia-sink-api-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-sink-api/2.2.0/doxia-sink-api-2.2.0.jar</filePath>
+            <md5>8ab33090c3c3fd510dce2118393fdd6f</md5>
+            <sha1>96ca5f5976f4a0e2005a55e7531ed9bc117b4017</sha1>
+            <sha256>1cf690ce301a6baea1345def8bcedf0b7995f95b2cf64694bff38ed32e512ae9</sha256>
             <description>Doxia Sink API.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -9156,7 +8212,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -9221,7 +8277,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -9256,37 +8312,37 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-sink-api@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-sink-api@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-site-model-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-site-model/2.0.0/doxia-site-model-2.0.0.jar</filePath>
-            <md5>4da689094c6e4a2d6457d21ce959ac42</md5>
-            <sha1>6a43c5b58b9acbf789618efdda23d5cb9fb0981f</sha1>
-            <sha256>f6ec9ef75a41d1b826e5ecf02d92c5de90a6bc70ea93d5340988703223bf2205</sha256>
+            <fileName>doxia-site-model-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-site-model/2.2.0/doxia-site-model-2.2.0.jar</filePath>
+            <md5>8a6a68df1515c4dc7d05e0ed3a5440dd</md5>
+            <sha1>91cb99c50808564241348e58b780bce06a143e7a</sha1>
+            <sha256>d210e862cea297a207d1c95af96db1e3c1cb25b0b8646850f4d4bf484090b673</sha256>
             <description>The Site Model handles the descriptor for sites, also known as site.xml.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -9317,7 +8373,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -9382,7 +8438,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -9417,37 +8473,37 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-site-model@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-site-model@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-site-renderer-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-site-renderer/2.0.0/doxia-site-renderer-2.0.0.jar</filePath>
-            <md5>0af057ade4d5bc3b41a06cf1100bbd93</md5>
-            <sha1>b68214ec1d3250a4594f598f054977d961e66ac8</sha1>
-            <sha256>6cdee370194f4b9f742d12ef46528042f480d9bdf3de832de2792e1ae9ffc68d</sha256>
+            <fileName>doxia-site-renderer-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-site-renderer/2.2.0/doxia-site-renderer-2.2.0.jar</filePath>
+            <md5>e45d8c4714e14968502e9dff4b98eb0e</md5>
+            <sha1>792feb63a319d9d0328ffc17f13cb1225ae27ac0</sha1>
+            <sha256>d5af662472bcec962ebafdb8522b97a8ff48c0e15708c545080516767e231cd0</sha256>
             <description>The Site Renderer handles the rendering of sites, merging site model with document content.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -9473,7 +8529,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -9533,7 +8589,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -9568,37 +8624,61 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-site-renderer@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-site-renderer@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>doxia-skin-model-2.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-skin-model/2.0.0/doxia-skin-model-2.0.0.jar</filePath>
-            <md5>9daee5a484a8a9cb32b2fe6cfea42531</md5>
-            <sha1>86913a4d7f1acbf26d426c97adecb18e21938ebf</sha1>
-            <sha256>3ced0d90353f49e8eb1458f54664b93ec117d79b9789a576da41e2f6f99723e0</sha256>
+            <fileName>doxia-site-renderer-2.2.0.jar: mermaid-11.13.0.min.js</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-site-renderer/2.2.0/doxia-site-renderer-2.2.0.jar/js/mermaid-11.13.0.min.js</filePath>
+            <md5>dea6a27074615535e25724f772acd9b1</md5>
+            <sha1>c63f3e1eb4941fc68c8b2b7893a86123b2cc6509</sha1>
+            <sha256>07056f2ec1fe7f7da4531755726ae93f13cc260a543c8d706c0b29e8999f05bb</sha256>
+            <projectReferences>
+                <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
+            </projectReferences>
+            <evidenceCollected>
+            </evidenceCollected>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>doxia-site-renderer-2.2.0.jar: mermaid-11.13.0.tiny.min.js</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-site-renderer/2.2.0/doxia-site-renderer-2.2.0.jar/js/mermaid-11.13.0.tiny.min.js</filePath>
+            <md5>6a553790010de730d0de646e8f9a74a8</md5>
+            <sha1>555e6e99f3f3ebf2ddf525c47bf6c6d4cea48a78</sha1>
+            <sha256>b08451436a5517d5056e682d4d1bde96672eefad2b6f8a1b02169be56f1265fd</sha256>
+            <projectReferences>
+                <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
+            </projectReferences>
+            <evidenceCollected>
+            </evidenceCollected>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>doxia-skin-model-2.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/doxia/doxia-skin-model/2.2.0/doxia-skin-model-2.2.0.jar</filePath>
+            <md5>03713e0254d586999798c96853c8ab12</md5>
+            <sha1>2c440d806a912e38c3622c28ff2e4360ee25815b</sha1>
+            <sha256>e5a2356096b2bc90ee0d5d55098a308dbf6203df8b3e533800d856c1aaddcdb6</sha256>
             <description>The Skin Model defines metadata for Doxia Sitetools skins.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -9624,7 +8704,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -9684,7 +8764,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -9719,22 +8799,22 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.0.0</value>
+                    <value>2.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.doxia/doxia-skin-model@2.0.0</id>
+                    <id>pkg:maven/org.apache.maven.doxia/doxia-skin-model@2.2.0</id>
                 </package>
             </identifiers>
         </dependency>
@@ -14418,7 +13498,7 @@ Brotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -21283,193 +20363,6 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>json-simple-3.0.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/com/github/cliftonlabs/json-simple/3.0.2/json-simple-3.0.2.jar</filePath>
-            <md5>148c0d1bdc1bcb24394627d6930ee9ad</md5>
-            <sha1>2337afdb06134a12fc0239299c3ceb2e9c209516</sha1>
-            <sha256>fda65a9ad0e1ac0c88987106e89aa4d8b2a2495e7e042371efa83813f65b7295</sha256>
-            <description>Java 7+ toolkit to quickly develop RFC 4627 JSON compatible applications.</description>
-            <license>The Apache Software License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt</license>
-            <projectReferences>
-                <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
-            </projectReferences>
-            <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
-            </includedBy>
-            <evidenceCollected>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>file</source>
-                    <name>name</name>
-                    <value>json-simple</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>cliftonlabs</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>github</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>implementation-url</name>
-                    <value>https://cliftonlabs.github.io/json-simple/</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>Implementation-Vendor-Id</name>
-                    <value>com.github.cliftonlabs</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>json-simple</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>json-simple</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>davin.loegering@cliftonlabs.com</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Davin Loegering</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Yidong Fang</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer org</name>
-                    <value>Clifton Labs</value>
-                </evidence>
-                <evidence type="vendor" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>developer org URL</name>
-                    <value>https://cliftonlabs.com</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>groupid</name>
-                    <value>com.github.cliftonlabs</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGH">
-                    <source>pom</source>
-                    <name>name</name>
-                    <value>JSON.simple</value>
-                </evidence>
-                <evidence type="vendor" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>url</name>
-                    <value>https://cliftonlabs.github.io/json-simple/</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>file</source>
-                    <name>name</name>
-                    <value>json-simple</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>cliftonlabs</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>github</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Title</name>
-                    <value>JSON.simple</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>Manifest</source>
-                    <name>implementation-url</name>
-                    <value>https://cliftonlabs.github.io/json-simple/</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>Manifest</source>
-                    <name>specification-title</name>
-                    <value>JSON.simple</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>artifactid</name>
-                    <value>json-simple</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer email</name>
-                    <value>davin.loegering@cliftonlabs.com</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Davin Loegering</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer name</name>
-                    <value>Yidong Fang</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer org</name>
-                    <value>Clifton Labs</value>
-                </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>pom</source>
-                    <name>developer org URL</name>
-                    <value>https://cliftonlabs.com</value>
-                </evidence>
-                <evidence type="product" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>groupid</name>
-                    <value>com.github.cliftonlabs</value>
-                </evidence>
-                <evidence type="product" confidence="HIGH">
-                    <source>pom</source>
-                    <name>name</name>
-                    <value>JSON.simple</value>
-                </evidence>
-                <evidence type="product" confidence="MEDIUM">
-                    <source>pom</source>
-                    <name>url</name>
-                    <value>https://cliftonlabs.github.io/json-simple/</value>
-                </evidence>
-                <evidence type="version" confidence="HIGH">
-                    <source>file</source>
-                    <name>version</name>
-                    <value>3.0.2</value>
-                </evidence>
-                <evidence type="version" confidence="HIGH">
-                    <source>Manifest</source>
-                    <name>Implementation-Version</name>
-                    <value>3.0.2</value>
-                </evidence>
-                <evidence type="version" confidence="HIGHEST">
-                    <source>pom</source>
-                    <name>version</name>
-                    <value>3.0.2</value>
-                </evidence>
-            </evidenceCollected>
-            <identifiers>
-                <package confidence="HIGH">
-                    <id>pkg:maven/com.github.cliftonlabs/json-simple@3.0.2</id>
-                </package>
-            </identifiers>
-        </dependency>
-        <dependency isVirtual="false">
             <fileName>jspecify-1.0.0.jar</fileName>
             <filePath>/home/runner/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar</filePath>
             <md5>9133aba420d0ca3b001dbb6ae9992cf6</md5>
@@ -22452,7 +21345,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -22929,7 +21822,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -23436,7 +22329,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -23587,7 +22480,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -23738,17 +22631,17 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-reporting-api-4.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.jar</filePath>
-            <md5>9c49fcb81d69bb5ec513d624c181fc05</md5>
-            <sha1>d3ad7e3d03463b5bd77e7d3ce94539cc723c8dfb</sha1>
-            <sha256>cb2cbde3c9c7288f7398a250dcf3c90cf92714cff301f22b298e1091b5def33c</sha256>
+            <fileName>maven-reporting-api-4.1.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/reporting/maven-reporting-api/4.1.0/maven-reporting-api-4.1.0.jar</filePath>
+            <md5>c05ba73a5a21b92b5e117a76117daddd</md5>
+            <sha1>d7c7e5410dca35892064745afeb3436512df3b4f</sha1>
+            <sha256>fc242e133d67e2aca18baaf111f4f2d580d37c7eed90174728ebdebdaa6cd03b</sha256>
             <description>API to manage report generation.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -23774,7 +22667,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -23839,7 +22732,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -23879,42 +22772,42 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
                 <evidence type="version" confidence="LOW">
                     <source>pom</source>
                     <name>parent-version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.reporting/maven-reporting-api@4.0.0</id>
+                    <id>pkg:maven/org.apache.maven.reporting/maven-reporting-api@4.1.0</id>
                 </package>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-reporting-impl-4.0.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/reporting/maven-reporting-impl/4.0.0/maven-reporting-impl-4.0.0.jar</filePath>
-            <md5>302ed7d914dc813380d361d1acb83c2f</md5>
-            <sha1>d3753b5c13a873a5ddb71f404c6fe1179a4688c2</sha1>
-            <sha256>e9e70fdb26ff8b1f15435e3a68866a25c85b1694007e0fbdfe84e48e946fe463</sha256>
+            <fileName>maven-reporting-impl-4.1.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/reporting/maven-reporting-impl/4.1.0/maven-reporting-impl-4.1.0.jar</filePath>
+            <md5>7bc6a5d5bbcef89fe548ecc90d63a2b2</md5>
+            <sha1>e45b997609bfbce5fd2f3f8a066a9dc9ead928f0</sha1>
+            <sha256>ee23fac12d322ad8b6bf1e19712eac9c040fb9bdaf283885c22cbc6e2fd34c59</sha256>
             <description>Abstract classes to manage report generation.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -23940,7 +22833,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -24005,7 +22898,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>1.8</value>
+                    <value>17</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -24045,27 +22938,27 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
                 <evidence type="version" confidence="LOW">
                     <source>pom</source>
                     <name>parent-version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>4.0.0</value>
+                    <value>4.1.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</id>
+                    <id>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</id>
                 </package>
             </identifiers>
         </dependency>
@@ -24239,7 +23132,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             <description>The application programming interface for the repository system.</description>
             <license>Apache-2.0;link=&quot;https://www.apache.org/licenses/LICENSE-2.0.txt&quot;</license>
             <projectReferences>
-                <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
+                <projectReference>SchemaSpy Maven Plugin:provided</projectReference>
             </projectReferences>
             <includedBy>
                 <reference>pkg:maven/org.apache.maven/maven-core@3.10.3</reference>
@@ -26218,17 +25111,17 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>maven-shared-utils-3.4.2.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar</filePath>
-            <md5>53a038f77a81cb5816ad2b1c7daa8711</md5>
-            <sha1>bfa28296272a5915b08de9f11f34a94b0a818fd0</sha1>
-            <sha256>b613357e1bad4dfc1dead801691c9460f9585fe7c6b466bc25186212d7d18487</sha256>
+            <fileName>maven-shared-utils-3.5.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/maven/shared/maven-shared-utils/3.5.0/maven-shared-utils-3.5.0.jar</filePath>
+            <md5>c0bd6cabb906c4e783e26477407c0f82</md5>
+            <sha1>e38e94ebaa665c409c981a7651feffd625de3112</sha1>
+            <sha256>d7beec59f8fbf6e49f88b954c9bda16e15d2a84fb8c93a313fafbc2dd2c7f18a</sha256>
             <description>Shared utilities for use by Maven core and plugins</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -26259,7 +25152,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>17</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -26324,7 +25217,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>17</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -26359,35 +25252,35 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>3.4.2</value>
+                    <value>3.5.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>3.4.2</value>
+                    <value>3.5.0</value>
                 </evidence>
                 <evidence type="version" confidence="LOW">
                     <source>pom</source>
                     <name>parent-version</name>
-                    <value>3.4.2</value>
+                    <value>3.5.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>3.4.2</value>
+                    <value>3.5.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.maven.shared/maven-shared-utils@3.4.2</id>
+                    <id>pkg:maven/org.apache.maven.shared/maven-shared-utils@3.5.0</id>
                 </package>
                 <vulnerabilityIds confidence="HIGHEST">
-                    <id>cpe:2.3:a:apache:maven_shared_utils:3.4.2:*:*:*:*:*:*:*</id>
-                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Aapache%3Amaven_shared_utils%3A3.4.2%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                    <id>cpe:2.3:a:apache:maven_shared_utils:3.5.0:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Aapache%3Amaven_shared_utils%3A3.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
                 </vulnerabilityIds>
                 <vulnerabilityIds confidence="HIGHEST">
-                    <id>cpe:2.3:a:utils_project:utils:3.4.2:*:*:*:*:*:*:*</id>
-                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Autils_project%3Autils%3A3.4.2%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                    <id>cpe:2.3:a:utils_project:utils:3.5.0:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Autils_project%3Autils%3A3.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
                 </vulnerabilityIds>
             </identifiers>
         </dependency>
@@ -26405,7 +25298,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -26626,7 +25519,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -27169,7 +26062,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -28542,16 +27435,18 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>plexus-i18n-1.0-beta-10.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-i18n/1.0-beta-10/plexus-i18n-1.0-beta-10.jar</filePath>
-            <md5>7f36c0459c853750c627f682ec7bcf52</md5>
-            <sha1>27506f59e54cc80b8c28b977c2bcd0478094e0cc</sha1>
-            <sha256>b87f25b512ffafcafbf4a05ab943812e9c6915291370c6b46016eb3836886c41</sha256>
+            <fileName>plexus-i18n-1.2.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-i18n/1.2.0/plexus-i18n-1.2.0.jar</filePath>
+            <md5>694ebce137c8dd7d0fa3c0d6ac2fc1ce</md5>
+            <sha1>19f1c611281c29de35ce443a2552cba743512a02</sha1>
+            <sha256>b69dfdd8703ba6dce00eacc2879a7eefdbc0a4dd83f0ac4963ca9341783e144c</sha256>
+            <description>Looks up localised messages from resource bundles, with a default bundle and
+    locale.</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -28564,17 +27459,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                     <name>package name</name>
                     <value>codehaus</value>
                 </evidence>
-                <evidence type="vendor" confidence="LOW">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>codehaus</value>
-                </evidence>
                 <evidence type="vendor" confidence="HIGHEST">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>i18n</value>
-                </evidence>
-                <evidence type="vendor" confidence="LOW">
                     <source>jar</source>
                     <name>package name</name>
                     <value>i18n</value>
@@ -28584,10 +27469,25 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                     <name>package name</name>
                     <value>plexus</value>
                 </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>automatic-module-name</name>
+                    <value>org.codehaus.plexus.i18n</value>
+                </evidence>
                 <evidence type="vendor" confidence="LOW">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>plexus</value>
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>25</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor</name>
+                    <value>Codehaus Plexus</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>specification-vendor</name>
+                    <value>Codehaus Plexus</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGHEST">
                     <source>pom</source>
@@ -28612,7 +27512,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="vendor" confidence="LOW">
                     <source>pom</source>
                     <name>parent-artifactid</name>
-                    <value>plexus-components</value>
+                    <value>plexus</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>file</source>
@@ -28629,20 +27529,30 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                     <name>package name</name>
                     <value>i18n</value>
                 </evidence>
-                <evidence type="product" confidence="LOW">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>i18n</value>
-                </evidence>
                 <evidence type="product" confidence="HIGHEST">
                     <source>jar</source>
                     <name>package name</name>
                     <value>plexus</value>
                 </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>automatic-module-name</name>
+                    <value>org.codehaus.plexus.i18n</value>
+                </evidence>
                 <evidence type="product" confidence="LOW">
-                    <source>jar</source>
-                    <name>package name</name>
-                    <value>plexus</value>
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>25</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Title</name>
+                    <value>Plexus I18N Component</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>specification-title</name>
+                    <value>Plexus I18N Component</value>
                 </evidence>
                 <evidence type="product" confidence="HIGHEST">
                     <source>pom</source>
@@ -28662,22 +27572,32 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="product" confidence="MEDIUM">
                     <source>pom</source>
                     <name>parent-artifactid</name>
-                    <value>plexus-components</value>
+                    <value>plexus</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>1.2.0</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Version</name>
+                    <value>1.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="LOW">
                     <source>pom</source>
                     <name>parent-version</name>
-                    <value>1.0-beta-10</value>
+                    <value>1.2.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>1.0-beta-10</value>
+                    <value>1.2.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.codehaus.plexus/plexus-i18n@1.0-beta-10</id>
+                    <id>pkg:maven/org.codehaus.plexus/plexus-i18n@1.2.0</id>
                 </package>
             </identifiers>
         </dependency>
@@ -29375,16 +28295,17 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>plexus-velocity-2.2.0.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-velocity/2.2.0/plexus-velocity-2.2.0.jar</filePath>
-            <md5>fd4bb44db19036ab360720360f09dccc</md5>
-            <sha1>75a983b74a4c0adcd0751528ff397ae308ef6d0c</sha1>
-            <sha256>3e7e902f492c973cf210ddb8267843a3b65e83f5067467e2f4d9af0051f6b8b9</sha256>
+            <fileName>plexus-velocity-2.4.0.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/codehaus/plexus/plexus-velocity/2.4.0/plexus-velocity-2.4.0.jar</filePath>
+            <md5>9a7f9a634a5fc0651d10700d1573197d</md5>
+            <sha1>8f0854b3a075fc8c291c3e8c97039b1504d5b34b</sha1>
+            <sha256>820eccf6d66d0acfdfc4ffcfc452a43a23c1d5f375da8d58ae5f17986ce8a817</sha256>
+            <description>A component which provides Apache Velocity templating engine integration</description>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -29407,10 +28328,15 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                     <name>package name</name>
                     <value>velocity</value>
                 </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>automatic-module-name</name>
+                    <value>org.codehaus.plexus.velocity</value>
+                </evidence>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>23</value>
+                    <value>25</value>
                 </evidence>
                 <evidence type="vendor" confidence="HIGH">
                     <source>Manifest</source>
@@ -29447,6 +28373,11 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                     <name>parent-artifactid</name>
                     <value>plexus</value>
                 </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>https://codehaus-plexus.github.io/plexus-velocity/</value>
+                </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>file</source>
                     <name>name</name>
@@ -29467,10 +28398,15 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                     <name>package name</name>
                     <value>velocity</value>
                 </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>automatic-module-name</name>
+                    <value>org.codehaus.plexus.velocity</value>
+                </evidence>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>23</value>
+                    <value>25</value>
                 </evidence>
                 <evidence type="product" confidence="HIGH">
                     <source>Manifest</source>
@@ -29502,30 +28438,35 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                     <name>parent-artifactid</name>
                     <value>plexus</value>
                 </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>https://codehaus-plexus.github.io/plexus-velocity/</value>
+                </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.2.0</value>
+                    <value>2.4.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.2.0</value>
+                    <value>2.4.0</value>
                 </evidence>
                 <evidence type="version" confidence="LOW">
                     <source>pom</source>
                     <name>parent-version</name>
-                    <value>2.2.0</value>
+                    <value>2.4.0</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.2.0</value>
+                    <value>2.4.0</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.codehaus.plexus/plexus-velocity@2.2.0</id>
+                    <id>pkg:maven/org.codehaus.plexus/plexus-velocity@2.4.0</id>
                 </package>
             </identifiers>
         </dependency>
@@ -29707,7 +28648,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -30267,7 +29208,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@5.4.2-SNAPSHOT</reference>
+                <reference>pkg:maven/nl.geodienstencentrum.maven/schemaspy-maven-plugin@6.0.0-SNAPSHOT</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -40136,18 +39077,18 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
             </identifiers>
         </dependency>
         <dependency isVirtual="false">
-            <fileName>velocity-engine-core-2.4.jar</fileName>
-            <filePath>/home/runner/.m2/repository/org/apache/velocity/velocity-engine-core/2.4/velocity-engine-core-2.4.jar</filePath>
-            <md5>8dc3c7a26823ee88253f7aa9250c094e</md5>
-            <sha1>55dfc20bbc4968cf70c5ae5165b5b0324e0067d9</sha1>
-            <sha256>1bf78c2ade46f209bf93ebe72ed2af5b989ca7a1de0a015fc1b92a62f56b6549</sha256>
+            <fileName>velocity-engine-core-2.4.1.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/apache/velocity/velocity-engine-core/2.4.1/velocity-engine-core-2.4.1.jar</filePath>
+            <md5>41a3757dc9d701590be703d1f2bd2462</md5>
+            <sha1>0b662837e8006d5c383bd128503ea86ef5b4d361</sha1>
+            <sha256>1c19157d1171d560088e485be97c93a7a2f7e9f56e517f0a30273c5c39df6231</sha256>
             <description>Apache Velocity is a general purpose template engine.</description>
             <license>https://www.apache.org/licenses/LICENSE-2.0.txt</license>
             <projectReferences>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
@@ -40168,7 +39109,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>11</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="vendor" confidence="LOW">
                     <source>Manifest</source>
@@ -40238,7 +39179,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
                     <name>build-jdk-spec</name>
-                    <value>11</value>
+                    <value>21</value>
                 </evidence>
                 <evidence type="product" confidence="LOW">
                     <source>Manifest</source>
@@ -40288,26 +39229,31 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <evidence type="version" confidence="HIGH">
                     <source>file</source>
                     <name>version</name>
-                    <value>2.4</value>
+                    <value>2.4.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Bundle-Version</name>
+                    <value>2.4.1</value>
                 </evidence>
                 <evidence type="version" confidence="HIGH">
                     <source>Manifest</source>
                     <name>Implementation-Version</name>
-                    <value>2.4</value>
+                    <value>2.4.1</value>
                 </evidence>
                 <evidence type="version" confidence="HIGHEST">
                     <source>pom</source>
                     <name>version</name>
-                    <value>2.4</value>
+                    <value>2.4.1</value>
                 </evidence>
             </evidenceCollected>
             <identifiers>
                 <package confidence="HIGH">
-                    <id>pkg:maven/org.apache.velocity/velocity-engine-core@2.4</id>
+                    <id>pkg:maven/org.apache.velocity/velocity-engine-core@2.4.1</id>
                 </package>
                 <vulnerabilityIds confidence="HIGHEST">
-                    <id>cpe:2.3:a:apache:velocity_engine:2.4:*:*:*:*:*:*:*</id>
-                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Aapache%3Avelocity_engine%3A2.4%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                    <id>cpe:2.3:a:apache:velocity_engine:2.4.1:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Aapache%3Avelocity_engine%3A2.4.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
                 </vulnerabilityIds>
             </identifiers>
         </dependency>
@@ -40322,7 +39268,7 @@ LGPL-2.1: http://opensource.org/licenses/LGPL-2.1</license>
                 <projectReference>SchemaSpy Maven Plugin:compile</projectReference>
             </projectReferences>
             <includedBy>
-                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.0.0</reference>
+                <reference>pkg:maven/org.apache.maven.reporting/maven-reporting-impl@4.1.0</reference>
             </includedBy>
             <evidenceCollected>
                 <evidence type="vendor" confidence="HIGH">
