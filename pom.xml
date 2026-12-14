@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>nl.geodienstencentrum.maven</groupId>
     <artifactId>schemaspy-maven-plugin</artifactId>
-    <version>5.4.2-SNAPSHOT</version>
+    <version>6.0.0-SNAPSHOT</version>
     <packaging>maven-plugin</packaging>
     <name>SchemaSpy Maven Plugin</name>
     <description>
@@ -49,7 +49,7 @@
         </developer>
     </developers>
     <prerequisites>
-        <maven>3.8.9</maven>
+        <maven>3.9.16</maven>
     </prerequisites>
     <scm>
         <connection>scm:git:git://github.com/GeoDienstenCentrum/schemaspy-maven-plugin.git</connection>
